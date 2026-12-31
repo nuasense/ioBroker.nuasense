@@ -39,7 +39,7 @@
     "@iobroker/eslint-config": "^2.3.4",
     "@iobroker/testing": "^6.3.0",
     "@iobroker/types": "^7.2.2",
-    "@types/node": "^22.20.2"
+    "@types/node": "^22.20.8"
   },
   "main": "main.js",
   "files": [
